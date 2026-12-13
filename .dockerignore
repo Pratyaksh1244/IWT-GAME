@@ -1,0 +1,6 @@
+.git
+.gitignore
+.vercel
+.env*
+start-game.bat
+README.md

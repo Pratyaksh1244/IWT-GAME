@@ -1,0 +1,112 @@
+[
+    {
+        "id": "run-4ab2cff7af3f",
+        "callsign": "Cipher_338",
+        "difficulty": "operative",
+        "score": 31876,
+        "level": 5,
+        "waves": 4,
+        "accuracy": 88.5,
+        "max_combo": 5,
+        "created_at": "2026-12-13T17:07:11+00:00"
+    },
+    {
+        "id": "run-d220f59fd761",
+        "callsign": "Cipher_338",
+        "difficulty": "operative",
+        "score": 26465,
+        "level": 5,
+        "waves": 4,
+        "accuracy": 87.5,
+        "max_combo": 5,
+        "created_at": "2026-12-13T17:10:03+00:00"
+    },
+    {
+        "id": "run-dc9d64d1af12",
+        "callsign": "Cipher_338",
+        "difficulty": "operative",
+        "score": 25121,
+        "level": 4,
+        "waves": 3,
+        "accuracy": 85.7,
+        "max_combo": 5,
+        "created_at": "2026-12-13T17:10:54+00:00"
+    },
+    {
+        "id": "seed-1",
+        "callsign": "AegisZero",
+        "difficulty": "overdrive",
+        "score": 14850,
+        "level": 11,
+        "waves": 10,
+        "accuracy": 96.4,
+        "max_combo": 4.5,
+        "created_at": "2026-12-10T18:20:00+05:30"
+    },
+    {
+        "id": "seed-2",
+        "callsign": "NovaPulse",
+        "difficulty": "operative",
+        "score": 11240,
+        "level": 9,
+        "waves": 8,
+        "accuracy": 93.8,
+        "max_combo": 4,
+        "created_at": "2026-12-11T14:05:00+05:30"
+    },
+    {
+        "id": "seed-3",
+        "callsign": "ByteSpecter",
+        "difficulty": "overdrive",
+        "score": 9680,
+        "level": 8,
+        "waves": 7,
+        "accuracy": 91.2,
+        "max_combo": 3.5,
+        "created_at": "2026-12-11T21:30:00+05:30"
+    },
+    {
+        "id": "seed-4",
+        "callsign": "Kestrel_07",
+        "difficulty": "operative",
+        "score": 7840,
+        "level": 7,
+        "waves": 6,
+        "accuracy": 89.5,
+        "max_combo": 3,
+        "created_at": "2026-12-12T10:15:00+05:30"
+    },
+    {
+        "id": "run-e6d7477fcc23",
+        "callsign": "Cipher_696",
+        "difficulty": "operative",
+        "score": 6984,
+        "level": 3,
+        "waves": 2,
+        "accuracy": 76.9,
+        "max_combo": 3.5,
+        "created_at": "2026-12-13T16:56:23+00:00"
+    },
+    {
+        "id": "seed-5",
+        "callsign": "VortexHex",
+        "difficulty": "cadet",
+        "score": 5420,
+        "level": 6,
+        "waves": 5,
+        "accuracy": 94,
+        "max_combo": 2.8,
+        "created_at": "2026-12-12T19:45:00+05:30"
+    },
+    {
+        "id": "run-6fe4de6c94a4",
+        "callsign": "Pratyaksh",
+        "difficulty": "operative",
+        "score": 1422,
+        "level": 2,
+        "waves": 1,
+        "accuracy": 57.1,
+        "max_combo": 2,
+        "created_at": "2026-12-13T16:54:04+00:00"
+    }
+]
